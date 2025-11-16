@@ -1,0 +1,1 @@
+Place images of known people here. Use file names like John.jpg, Mary.png.
